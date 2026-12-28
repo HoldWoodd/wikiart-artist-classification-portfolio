@@ -44,8 +44,8 @@ To regenerate it with the original archive and scikit-learn installed, run
 
 ## Open-access examples
 
-These 128 × 128 illustrations were resized from public-domain digital images
-provided by the Art Institute of Chicago. They illustrate three artist classes
+These illustrations use open-access digital images
+from the Art Institute of Chicago collection. They illustrate four artist classes
 and are separate from the WikiArt files in the sample manifest.
 
 | Artwork | 128 × 128 image | Source |
@@ -53,3 +53,10 @@ and are separate from the WikiArt files in the sample manifest.
 | Claude Monet, *Water Lilies* | [JPEG](examples/monet-water-lilies.jpg) | [Art Institute of Chicago](https://www.artic.edu/artworks/16568) |
 | Vincent van Gogh, *Self-Portrait* | [JPEG](examples/van-gogh-self-portrait.jpg) | [Art Institute of Chicago](https://www.artic.edu/artworks/80607) |
 | Katsushika Hokusai, *The Great Wave* | [JPEG](examples/hokusai-great-wave.jpg) | [Art Institute of Chicago](https://www.artic.edu/artworks/24645) |
+
+### Larger images
+
+- [Water Lilies](examples/full/monet-water-lilies.jpg)
+- [Self-Portrait](examples/full/van-gogh-self-portrait.jpg)
+- [The Great Wave](examples/full/hokusai-great-wave.png)
+- [Old Man with a Gold Chain](examples/full/rembrandt-old-man.jpg) · [Art Institute of Chicago](https://www.artic.edu/artworks/95998)
