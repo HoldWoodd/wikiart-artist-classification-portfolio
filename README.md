@@ -18,3 +18,20 @@ My main contributions were designing the research question, collecting and curat
 - Dataset source: [WikiArt on Kaggle](https://www.kaggle.com/datasets/steubk/wikiart). The preparation notebooks document the subset used in the project.
 
 This repository presents the April 2026 team project for portfolio review.
+
+## Sample manifest and data split
+
+[`samples.csv`](samples.csv) lists the exact image filenames from the curated
+subset, artist labels, alphabetical class IDs, and a reproducible train,
+validation, and test assignment. Paths are relative to the extracted
+`WikiArt_128` directory. The archive is retained separately from this public
+repository. See [WikiArt's terms](https://www.wikiart.org/en/terms-of-use).
+
+The split uses sorted paths, stratification, and the notebooks' seed (42) and
+split proportions (64/16/20). The original notebooks read filenames in
+filesystem order and did not export per-image assignments. This manifest
+therefore documents a reproducible reconstruction and may differ from the
+historical split behind the reported results.
+
+To regenerate it with the original archive and scikit-learn installed, run
+`python build_manifest.py /path/to/WikiArt_128.zip`.
