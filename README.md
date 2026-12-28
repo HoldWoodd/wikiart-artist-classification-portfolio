@@ -24,8 +24,12 @@ This repository presents the April 2026 team project for portfolio review.
 [`samples.csv`](samples.csv) lists the exact image filenames from the curated
 subset, artist labels, alphabetical class IDs, and a reproducible train,
 validation, and test assignment. Paths are relative to the extracted
-`WikiArt_128` directory. The archive is retained separately from this public
-repository. See [WikiArt's terms](https://www.wikiart.org/en/terms-of-use).
+`WikiArt_128` directory.
+
+We have not verified redistribution permission for the WikiArt images, so
+the resized dataset is not included in this public repository. We provide
+only the sample manifest, class labels, and data split. See
+[WikiArt's terms](https://www.wikiart.org/en/terms-of-use).
 
 The split uses sorted paths, stratification, and the notebooks' seed (42) and
 split proportions (64/16/20). The original notebooks read filenames in
