@@ -53,6 +53,4 @@ and are separate from the WikiArt files in the sample manifest.
 - [The Great Wave](examples/full/hokusai-great-wave.png) · [Art Institute of Chicago](https://www.artic.edu/artworks/24645)
 - [Old Man with a Gold Chain](examples/full/rembrandt-old-man.jpg) · [Art Institute of Chicago](https://www.artic.edu/artworks/95998)
 
-## Random Forest results
-
-![Random Forest hyperparameter tuning curves and five-class test confusion matrix](random-forest-results.png)
+![Two 128-pixel artwork inputs above the Random Forest tuning curves and confusion matrix](wikiart-composite.png)
