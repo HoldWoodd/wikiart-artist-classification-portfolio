@@ -1,5 +1,7 @@
 # Artist Classification on WikiArt
 
+[Joe Chen’s project portfolio](https://holdwoodd.github.io/#wikiart) · [Project report (PDF)](https://holdwoodd.github.io/wikiart-report.pdf)
+
 **April 2026 · Team project**
 
 This project compares classical machine learning and deep learning methods for identifying the artist of a painting. The team curated a balanced WikiArt subset of 1,000 paintings by Van Gogh, Hokusai, Monet, Picasso, and Rembrandt. On the held-out test split, the ResNet-18 model achieved 74.0% accuracy, compared with 63.5% for Random Forest, the strongest classical baseline.
@@ -39,3 +41,15 @@ historical split behind the reported results.
 
 To regenerate it with the original archive and scikit-learn installed, run
 `python build_manifest.py /path/to/WikiArt_128.zip`.
+
+## Open-access examples
+
+These 128 × 128 illustrations were resized from public-domain digital images
+provided by the Art Institute of Chicago. They illustrate three artist classes
+and are separate from the WikiArt files in the sample manifest.
+
+| Artwork | 128 × 128 image | Source |
+| --- | --- | --- |
+| Claude Monet, *Water Lilies* | [JPEG](examples/monet-water-lilies.jpg) | [Art Institute of Chicago](https://www.artic.edu/artworks/16568) |
+| Vincent van Gogh, *Self-Portrait* | [JPEG](examples/van-gogh-self-portrait.jpg) | [Art Institute of Chicago](https://www.artic.edu/artworks/80607) |
+| Katsushika Hokusai, *The Great Wave* | [JPEG](examples/hokusai-great-wave.jpg) | [Art Institute of Chicago](https://www.artic.edu/artworks/24645) |
